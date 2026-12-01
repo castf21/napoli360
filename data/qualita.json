@@ -1,14 +1,19 @@
 {
- "generated": "2026-11-30T04:40Z",
- "validator": "gtfs-validator-8.0.1-cli.jar",
+ "generated": "2026-12-01T21:27Z",
+ "validator": "gtfs-validator-9.0.0-cli.jar",
  "feeds": [
   {
    "name": "ANM",
    "ok": true,
    "errori": 0,
-   "avvisi": 2187,
+   "avvisi": 34372,
    "info": 0,
    "principali": [
+    {
+     "codice": "missing_recommended_field",
+     "gravita": "WARNING",
+     "quanti": 32177
+    },
     {
      "codice": "mixed_case_recommended_field",
      "gravita": "WARNING",
@@ -30,14 +35,14 @@
      "quanti": 53
     },
     {
-     "codice": "missing_recommended_file",
+     "codice": "duplicate_trips",
      "gravita": "WARNING",
-     "quanti": 1
+     "quanti": 8
     }
    ],
    "html": "data/qualita/ANM.html",
    "controlli": {
-    "corse_oggi": 10900,
+    "corse_oggi": 11117,
     "giorni_senza_servizio_prossimi_7": [],
     "fermate": 2370,
     "fermate_accessibili_dichiarate": 0
@@ -51,9 +56,14 @@
    "name": "EAV",
    "ok": true,
    "errori": 0,
-   "avvisi": 81,
+   "avvisi": 6779,
    "info": 6648,
    "principali": [
+    {
+     "codice": "missing_recommended_field",
+     "gravita": "WARNING",
+     "quanti": 6692
+    },
     {
      "codice": "leading_or_trailing_whitespaces",
      "gravita": "WARNING",
@@ -65,19 +75,19 @@
      "quanti": 17
     },
     {
+     "codice": "duplicate_trips",
+     "gravita": "WARNING",
+     "quanti": 4
+    },
+    {
+     "codice": "stops_too_close",
+     "gravita": "WARNING",
+     "quanti": 2
+    },
+    {
      "codice": "missing_recommended_file",
      "gravita": "WARNING",
      "quanti": 1
-    },
-    {
-     "codice": "trip_coverage_not_active_for_next7_days",
-     "gravita": "WARNING",
-     "quanti": 1
-    },
-    {
-     "codice": "unsorted_stop_times",
-     "gravita": "INFO",
-     "quanti": 6648
     }
    ],
    "html": "data/qualita/EAV.html",
