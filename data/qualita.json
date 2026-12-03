@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T21:27Z",
- "validator": "gtfs-validator-9.0.0-cli.jar",
+ "generated": "2026-12-03T02:41Z",
+ "validator": "gtfs-validator-9.0.1-cli.jar",
  "feeds": [
   {
    "name": "ANM",
