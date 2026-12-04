@@ -1,38 +1,38 @@
 {
- "generated": "2026-12-03T02:41Z",
+ "generated": "2026-12-04T04:30Z",
  "validator": "gtfs-validator-9.0.1-cli.jar",
  "feeds": [
   {
    "name": "ANM",
    "ok": true,
    "errori": 0,
-   "avvisi": 34372,
-   "info": 0,
+   "avvisi": 33903,
+   "info": 1,
    "principali": [
     {
      "codice": "missing_recommended_field",
      "gravita": "WARNING",
-     "quanti": 32177
+     "quanti": 31716
     },
     {
      "codice": "mixed_case_recommended_field",
      "gravita": "WARNING",
-     "quanti": 1624
+     "quanti": 1616
     },
     {
      "codice": "leading_or_trailing_whitespaces",
      "gravita": "WARNING",
-     "quanti": 397
+     "quanti": 396
     },
     {
      "codice": "same_route_and_agency_url",
      "gravita": "WARNING",
-     "quanti": 112
+     "quanti": 111
     },
     {
      "codice": "inconsistent_route_type_for_block_id",
      "gravita": "WARNING",
-     "quanti": 53
+     "quanti": 54
     },
     {
      "codice": "duplicate_trips",
@@ -42,13 +42,17 @@
    ],
    "html": "data/qualita/ANM.html",
    "controlli": {
-    "corse_oggi": 11117,
-    "giorni_senza_servizio_prossimi_7": [],
-    "fermate": 2370,
+    "corse_oggi": 0,
+    "giorni_senza_servizio_prossimi_7": [
+     "20261204",
+     "20261205",
+     "20261206"
+    ],
+    "fermate": 75,
     "fermate_accessibili_dichiarate": 0
    },
    "validita": {
-    "feedServiceWindowStart": "2026-11-09",
+    "feedServiceWindowStart": "2026-12-07",
     "feedServiceWindowEnd": "2026-12-31"
    }
   },
