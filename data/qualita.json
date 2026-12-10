@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:58Z",
+ "generated": "2026-12-10T18:30Z",
  "validator": "gtfs-validator-9.0.1-cli.jar",
  "feeds": [
   {
@@ -42,7 +42,7 @@
    ],
    "html": "data/qualita/ANM.html",
    "controlli": {
-    "corse_oggi": 10883,
+    "corse_oggi": 10889,
     "giorni_senza_servizio_prossimi_7": [],
     "fermate": 2347,
     "fermate_accessibili_dichiarate": 0
