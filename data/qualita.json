@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:33Z",
+ "generated": "2026-12-16T14:46Z",
  "validator": "gtfs-validator-9.0.1-cli.jar",
  "feeds": [
   {
@@ -42,7 +42,7 @@
    ],
    "html": "data/qualita/ANM.html",
    "controlli": {
-    "corse_oggi": 10889,
+    "corse_oggi": 10883,
     "giorni_senza_servizio_prossimi_7": [],
     "fermate": 2347,
     "fermate_accessibili_dichiarate": 0
@@ -56,18 +56,18 @@
    "name": "EAV",
    "ok": true,
    "errori": 0,
-   "avvisi": 6779,
-   "info": 6648,
+   "avvisi": 9439,
+   "info": 9313,
    "principali": [
     {
      "codice": "missing_recommended_field",
      "gravita": "WARNING",
-     "quanti": 6692
+     "quanti": 9345
     },
     {
      "codice": "leading_or_trailing_whitespaces",
      "gravita": "WARNING",
-     "quanti": 62
+     "quanti": 64
     },
     {
      "codice": "mixed_case_recommended_field",
@@ -77,7 +77,7 @@
     {
      "codice": "duplicate_trips",
      "gravita": "WARNING",
-     "quanti": 4
+     "quanti": 10
     },
     {
      "codice": "stops_too_close",
@@ -92,14 +92,14 @@
    ],
    "html": "data/qualita/EAV.html",
    "controlli": {
-    "corse_oggi": 683,
+    "corse_oggi": 2771,
     "giorni_senza_servizio_prossimi_7": [],
-    "fermate": 129,
+    "fermate": 3066,
     "fermate_accessibili_dichiarate": 0
    },
    "validita": {
-    "feedServiceWindowStart": "2025-09-15",
-    "feedServiceWindowEnd": "2030-12-31"
+    "feedServiceWindowStart": "2026-11-01",
+    "feedServiceWindowEnd": "2027-12-31"
    }
   }
  ]
