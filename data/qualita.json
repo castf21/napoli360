@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:49Z",
+ "generated": "2026-12-19T09:24Z",
  "validator": "gtfs-validator-9.0.1-cli.jar",
  "feeds": [
   {
@@ -42,9 +42,9 @@
    ],
    "html": "data/qualita/ANM.html",
    "controlli": {
-    "corse_oggi": 10917,
+    "corse_oggi": 9980,
     "giorni_senza_servizio_prossimi_7": [],
-    "fermate": 2356,
+    "fermate": 2272,
     "fermate_accessibili_dichiarate": 0
    },
    "validita": {
@@ -92,9 +92,9 @@
    ],
    "html": "data/qualita/EAV.html",
    "controlli": {
-    "corse_oggi": 2749,
+    "corse_oggi": 2525,
     "giorni_senza_servizio_prossimi_7": [],
-    "fermate": 3081,
+    "fermate": 2974,
     "fermate_accessibili_dichiarate": 0
    },
    "validita": {
