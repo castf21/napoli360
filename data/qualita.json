@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:47Z",
+ "generated": "2026-12-29T11:15Z",
  "validator": "gtfs-validator-9.0.1-cli.jar",
  "feeds": [
   {
@@ -46,7 +46,8 @@
     "giorni_senza_servizio_prossimi_7": [
      "20270101",
      "20270102",
-     "20270103"
+     "20270103",
+     "20270104"
     ],
     "fermate": 2335,
     "fermate_accessibili_dichiarate": 0
