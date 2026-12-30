@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:15Z",
+ "generated": "2026-12-30T10:54Z",
  "validator": "gtfs-validator-9.0.1-cli.jar",
  "feeds": [
   {
@@ -47,7 +47,8 @@
      "20270101",
      "20270102",
      "20270103",
-     "20270104"
+     "20270104",
+     "20270105"
     ],
     "fermate": 2335,
     "fermate_accessibili_dichiarate": 0
