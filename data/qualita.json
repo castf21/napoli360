@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T11:12Z",
+ "generated": "2027-01-01T11:19Z",
  "validator": "gtfs-validator-9.0.1-cli.jar",
  "feeds": [
   {
    "name": "ANM",
    "ok": true,
    "errori": 0,
-   "avvisi": 33903,
+   "avvisi": 33958,
    "info": 0,
    "principali": [
     {
@@ -30,28 +30,29 @@
      "quanti": 111
     },
     {
+     "codice": "expired_calendar",
+     "gravita": "WARNING",
+     "quanti": 55
+    },
+    {
      "codice": "inconsistent_route_type_for_block_id",
      "gravita": "WARNING",
      "quanti": 54
-    },
-    {
-     "codice": "duplicate_trips",
-     "gravita": "WARNING",
-     "quanti": 8
     }
    ],
    "html": "data/qualita/ANM.html",
    "controlli": {
-    "corse_oggi": 5599,
+    "corse_oggi": 0,
     "giorni_senza_servizio_prossimi_7": [
      "20270101",
      "20270102",
      "20270103",
      "20270104",
      "20270105",
-     "20270106"
+     "20270106",
+     "20270107"
     ],
-    "fermate": 181,
+    "fermate": 0,
     "fermate_accessibili_dichiarate": 0
    },
    "validita": {
@@ -99,9 +100,9 @@
    ],
    "html": "data/qualita/EAV.html",
    "controlli": {
-    "corse_oggi": 2020,
+    "corse_oggi": 311,
     "giorni_senza_servizio_prossimi_7": [],
-    "fermate": 2885,
+    "fermate": 129,
     "fermate_accessibili_dichiarate": 0
    },
    "validita": {
