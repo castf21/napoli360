@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:19Z",
+ "generated": "2027-01-02T10:32Z",
  "validator": "gtfs-validator-9.0.1-cli.jar",
  "feeds": [
   {
@@ -44,13 +44,13 @@
    "controlli": {
     "corse_oggi": 0,
     "giorni_senza_servizio_prossimi_7": [
-     "20270101",
      "20270102",
      "20270103",
      "20270104",
      "20270105",
      "20270106",
-     "20270107"
+     "20270107",
+     "20270108"
     ],
     "fermate": 0,
     "fermate_accessibili_dichiarate": 0
@@ -100,7 +100,7 @@
    ],
    "html": "data/qualita/EAV.html",
    "controlli": {
-    "corse_oggi": 311,
+    "corse_oggi": 587,
     "giorni_senza_servizio_prossimi_7": [],
     "fermate": 129,
     "fermate_accessibili_dichiarate": 0
